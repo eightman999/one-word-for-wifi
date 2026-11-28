@@ -4,8 +4,7 @@ WORD = "Gaslighting"
 
 
 def write_word(output_dir: str) -> None:
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w") as f:
+    with open(os.path.join(output_dir, "entry.txt"), "w") as f:
         f.write(f"{WORD}\n")
 
 
